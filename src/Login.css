@@ -1,0 +1,91 @@
+.login-main{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+form{
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto;
+    width: 50vh;
+    max-width: 250px;
+    height: 50vh;
+    border-radius: 10px;
+    border: 1px solid #f4f3ec;
+    background-color: #f4f3ec;
+    color: #000000;
+}
+
+
+section{
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto;
+    width: 50vh;
+    max-width: 250px;
+    height: 50vh;
+    border-radius: 10px;
+    border: 1px solid #f4f3ec;
+    background-color: #f4f3ec;
+    color: #000000;
+}
+
+h2{
+    color: #174439;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+div {
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+div > h2 {
+    color: white
+}
+
+div > button {
+    color: #174439;
+    background-color: white;
+}
+
+input{
+   padding: 5px;
+   margin: 5px;
+   border: 1px solid #0200001f;
+   border-radius: 5px;
+   background-color: #ffffff8c;
+   color: #000000;
+}
+
+input::placeholder {
+    color: #ac7c7c;
+}
+
+button{
+    padding: 5px;
+    width: 28.5vh;
+    margin-top: 5px;
+    border: none;
+    border-radius: 5px;
+    background-color:  #174439;
+    cursor: pointer;
+    color: #ffffff;
+    font-weight: bold;
+}
+
+button:hover{
+    background-color:  #22b38e;
+    color:  #174439
+}
